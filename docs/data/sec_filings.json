@@ -1,5 +1,31 @@
 [
   {
+    "date_filed": "2026-12-03",
+    "company": "Barkley Home LLC",
+    "amount_m": 0.59,
+    "city": "WICHITA",
+    "state": "KS",
+    "founded": "",
+    "cik": "0002168228",
+    "industry": "Other Technology",
+    "category": "Other Tech",
+    "what_they_do": "Building, buying, and selling homes lake area lots, as well as lake view and lake front lots Top Lake Barkley Area Developers for Your Dream Home.",
+    "website": "https://barkleyhomesllc.com"
+  },
+  {
+    "date_filed": "2026-12-03",
+    "company": "Shift EV, Inc.",
+    "amount_m": 6.0,
+    "city": "BROOKLYN",
+    "state": "NY",
+    "founded": "",
+    "cik": "0001857715",
+    "industry": "Manufacturing",
+    "category": "Other Tech",
+    "what_they_do": "Shift EV electrifies the vehicles you already own - in under an hour, with zero upfront cost.",
+    "website": "https://shift-ev.com"
+  },
+  {
     "date_filed": "2026-12-02",
     "company": "Medaica Inc.",
     "amount_m": 3.05,
