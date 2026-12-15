@@ -1,5 +1,31 @@
 [
   {
+    "date_filed": "2026-12-15",
+    "company": "Better Life Health, Inc.",
+    "amount_m": 50.0,
+    "city": "DOVER",
+    "state": "DE",
+    "founded": "",
+    "cik": "0002060240",
+    "industry": "Other Health Care",
+    "category": "AI / ML",
+    "what_they_do": "Tempat Untuk Membuat Hidupmu Membaik BetterLifeCare - Tempat Untuk Membuat Hidupmu Membaik Skip to content Arcade Dingdong Fishing: Game Arcade Ikan Paling Seru dari Spadegaming adminn1 July 27, 2026",
+    "website": "https://betterlifehealthcare.com"
+  },
+  {
+    "date_filed": "2026-12-15",
+    "company": "Mountain View Hospital, LLC",
+    "amount_m": 7.28,
+    "city": "IDAHO FALLS",
+    "state": "ID",
+    "founded": "",
+    "cik": "0002099108",
+    "industry": "Hospitals and Physicians",
+    "category": "AI / ML",
+    "what_they_do": "Vercel Security Checkpoint We're verifying your browser Website owner? Click here to fix Enable JavaScript to continue.",
+    "website": "https://mountainview-hospital.com"
+  },
+  {
     "date_filed": "2026-12-04",
     "company": "Symbiosis Technologies, Inc.",
     "amount_m": 9.29,
@@ -154,6 +180,21 @@
     "category": "Other Tech",
     "what_they_do": "Shift EV electrifies the vehicles you already own - in under an hour, with zero upfront cost.",
     "website": "https://shift-ev.com"
+  },
+  {
+    "date_filed": "2026-12-03",
+    "company": "Rubisc, Inc.",
+    "amount_m": 0.5,
+    "city": "COLLEGE STATION",
+    "state": "TX",
+    "founded": "",
+    "cik": "0002137638",
+    "industry": "Other Technology",
+    "category": "Other Tech",
+    "what_they_do": "One moment, please.",
+    "website": "https://rubis-caribbean.com",
+    "date_added": "2026-12-03",
+    "newly_found": true
   },
   {
     "date_filed": "2026-12-02",
