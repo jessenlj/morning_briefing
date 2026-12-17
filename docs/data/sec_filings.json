@@ -1,5 +1,31 @@
 [
   {
+    "date_filed": "2026-12-17",
+    "company": "Ocean Orthopedics, Inc.",
+    "amount_m": 0.28,
+    "city": "WESTPORT",
+    "state": "MA",
+    "founded": "",
+    "cik": "0002049431",
+    "industry": "Other Technology",
+    "category": "AI / ML",
+    "what_they_do": "Ocean Orthopedics specializes in arthroscopic surgery, joint replacement and reconstruction, sports medicine as well as trauma and fracture repair in Ventura, California.",
+    "website": "https://oceanorthopedics.com"
+  },
+  {
+    "date_filed": "2026-12-17",
+    "company": "Vanta Inc.",
+    "amount_m": 13.03,
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "founded": "",
+    "cik": "0001934145",
+    "industry": "Other Technology",
+    "category": "Cybersecurity",
+    "what_they_do": "Vanta automates the complex and time-consuming process of SOC 2, HIPAA, ISO 27001, PCI, and GDPR compliance certification.",
+    "website": "https://vanta.com"
+  },
+  {
     "date_filed": "2026-12-16",
     "company": "Apogee Semiconductor, Inc.",
     "amount_m": 8.5,
