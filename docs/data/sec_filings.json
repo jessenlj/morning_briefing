@@ -1,5 +1,57 @@
 [
   {
+    "date_filed": "2026-12-18",
+    "company": "TwinStar Entertainment, LLC",
+    "amount_m": 0.25,
+    "city": "LOS ANGELES",
+    "state": "CA",
+    "founded": "",
+    "cik": "0002168982",
+    "industry": "Other",
+    "category": "AI / ML",
+    "what_they_do": "",
+    "website": "https://twinstarentertainment.com"
+  },
+  {
+    "date_filed": "2026-12-18",
+    "company": "Two Daughters Entertainment Ltd",
+    "amount_m": 6.31,
+    "city": "LONDON",
+    "state": "X0",
+    "founded": "",
+    "cik": "0002001769",
+    "industry": "Other",
+    "category": "AI / ML",
+    "what_they_do": "Two Daughters Entertainment HOME COMPANY FILMS TV NEWS GALLERY DIGITAL CONTACT COMPANY The company was established in 2016 by James Reatchlous.",
+    "website": "https://twodaughtersentertainment.com"
+  },
+  {
+    "date_filed": "2026-12-18",
+    "company": "AmideBio, LLC",
+    "amount_m": 0.27,
+    "city": "LOUISVILLE",
+    "state": "CO",
+    "founded": "",
+    "cik": "0001483408",
+    "industry": "Biotechnology",
+    "category": "Biotech / Health",
+    "what_they_do": "AmideBio leverages its in-silico design and peptide synthesis capabilities to develop a pipeline of peptide drug candidates that target metabolic disease.",
+    "website": "https://amidebio.com"
+  },
+  {
+    "date_filed": "2026-12-18",
+    "company": "QurAlis Corp",
+    "amount_m": 41.01,
+    "city": "Cambridge",
+    "state": "MA",
+    "founded": "",
+    "cik": "0001811817",
+    "industry": "Pharmaceuticals",
+    "category": "Biotech / Health",
+    "what_they_do": "At QurAlis, we consider ourselves \u201cneuro pioneers\u201d because we are driven to explore the deepest aspects of human neurology in order to find the treatments Neuro Pioneers on a Quest to Cure - QurAlis N",
+    "website": "https://quralis.com"
+  },
+  {
     "date_filed": "2026-12-17",
     "company": "Ocean Orthopedics, Inc.",
     "amount_m": 0.28,
