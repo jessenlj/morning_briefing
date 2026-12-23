@@ -1,5 +1,57 @@
 [
   {
+    "date_filed": "2026-12-23",
+    "company": "Lirio, Inc.",
+    "amount_m": 18.88,
+    "city": "KNOXVILLE",
+    "state": "TN",
+    "founded": "",
+    "cik": "0001696371",
+    "industry": "Other Technology",
+    "category": "AI / ML",
+    "what_they_do": "At Lirio, we help health and life sciences organizations empower millions of patients and members worldwide to break through their toughest individual barriers and take the best individualized steps for their own journeys, powered by healthcare\u2019s only behavioral science +\u00a0 AI platform.",
+    "website": "https://lirio.com"
+  },
+  {
+    "date_filed": "2026-12-23",
+    "company": "ENGINE LABS INC",
+    "amount_m": 0.1,
+    "city": "SCOTTSDALE",
+    "state": "AZ",
+    "founded": "",
+    "cik": "0002170493",
+    "industry": "Other Technology",
+    "category": "Other Tech",
+    "what_they_do": "EngineLabs delivers expert coverage of high-performance engine building, dyno testing, and horsepower innovation for serious builders and enthusiasts.",
+    "website": "https://enginelabs.com"
+  },
+  {
+    "date_filed": "2026-12-23",
+    "company": "HyperLight Corp",
+    "amount_m": 55.0,
+    "city": "CAMBRIDGE",
+    "state": "MA",
+    "founded": "",
+    "cik": "0002129401",
+    "industry": "Other Technology",
+    "category": "AI / ML",
+    "what_they_do": "High-performance integrated photonics solution that meets the reliability and scalability demands of the AI era, powering AI, cloud, hyperscale data center and telecommunication infrastructure with unprecedented bandwidth and efficiency.",
+    "website": "https://hyperlightcorp.com"
+  },
+  {
+    "date_filed": "2026-12-23",
+    "company": "S4 Sports & Entertainment, Inc.",
+    "amount_m": 20.93,
+    "city": "NEW YORK",
+    "state": "NY",
+    "founded": "",
+    "cik": "0002006949",
+    "industry": "Other",
+    "category": "AI / ML",
+    "what_they_do": "",
+    "website": "https://s2sportsentertainment.com"
+  },
+  {
     "date_filed": "2026-12-21",
     "company": "FourC Health, Inc.",
     "amount_m": 0.75,
@@ -6609,19 +6661,6 @@
     "category": "Other Tech",
     "what_they_do": "EDRAY manages coordination with origin providers for seamless handoff from overseas vendors to North American destination operations EDRAY Home Skip to content Your browser does not support the video tag.",
     "website": "https://edray.com"
-  },
-  {
-    "date_filed": "2026-05-19",
-    "company": "Lirio, Inc.",
-    "amount_m": 1.6,
-    "city": "KNOXVILLE",
-    "state": "TN",
-    "founded": "",
-    "cik": "0001696371",
-    "industry": "Other Technology",
-    "category": "AI / ML",
-    "what_they_do": "The personalization engine for digital health, using behavioral science & AI to power hyper-personalized health experiences changing outcomes Lirio | The Personalization Engine for Digital Health.",
-    "website": "https://lirio.com"
   },
   {
     "date_filed": "2026-05-19",
