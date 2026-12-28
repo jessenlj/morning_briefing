@@ -1,5 +1,57 @@
 [
   {
+    "date_filed": "2026-12-28",
+    "company": "Pinakes Ltd",
+    "amount_m": 0.21,
+    "city": "EDINBURGH",
+    "state": "X0",
+    "founded": "",
+    "cik": "0002171239",
+    "industry": "Other Technology",
+    "category": "Other Tech",
+    "what_they_do": "Home | Pinakes Over Pinakes Bij Pinakes zijn we specialist in overheidscontacten.",
+    "website": "https://pinakes.be"
+  },
+  {
+    "date_filed": "2026-12-28",
+    "company": "Zentrik Co",
+    "amount_m": 0.2,
+    "city": "Belmont",
+    "state": "CA",
+    "founded": "",
+    "cik": "0002169576",
+    "industry": "Other Technology",
+    "category": "Other Tech",
+    "what_they_do": "V\u00e9rification d'identit\u00e9 par API : pi\u00e8ce d'identit\u00e9, selfie avec vivacit\u00e9, justificatif de domicile et filtrage AML, verdict sign\u00e9 par webhook.",
+    "website": "https://zentrikid.com"
+  },
+  {
+    "date_filed": "2026-12-28",
+    "company": "CodeRabbit Inc.",
+    "amount_m": 53.27,
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "founded": "",
+    "cik": "0002014393",
+    "industry": "Other Technology",
+    "category": "Other Tech",
+    "what_they_do": "Vom Tool bis zur Enterprise-L\u00f6sung.",
+    "website": "https://coderabbit.at"
+  },
+  {
+    "date_filed": "2026-12-28",
+    "company": "LEEO Inc.",
+    "amount_m": 8.0,
+    "city": "RENO",
+    "state": "NV",
+    "founded": "",
+    "cik": "0001950653",
+    "industry": "Insurance",
+    "category": "Fintech",
+    "what_they_do": "Transform your smile with a top cosmetic dentist in McLean.",
+    "website": "https://leeohdds.com"
+  },
+  {
     "date_filed": "2026-12-23",
     "company": "Lirio, Inc.",
     "amount_m": 18.88,
