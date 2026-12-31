@@ -1,5 +1,44 @@
 [
   {
+    "date_filed": "2026-12-31",
+    "company": "Databricks, Inc.",
+    "amount_m": 114.37,
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "founded": "",
+    "cik": "0001587468",
+    "industry": "Other Technology",
+    "category": "AI / ML",
+    "what_they_do": "Databricks offers a unified platform for data, analytics and AI.",
+    "website": "https://databricks.com"
+  },
+  {
+    "date_filed": "2026-12-31",
+    "company": "Mindset Medical, Inc.",
+    "amount_m": 2.94,
+    "city": "PHOENIX",
+    "state": "AZ",
+    "founded": "",
+    "cik": "0002016773",
+    "industry": "Other Health Care",
+    "category": "Biotech / Health",
+    "what_they_do": "Medical Mindset is your health companion.",
+    "website": "https://mindsetmedical.com"
+  },
+  {
+    "date_filed": "2026-12-31",
+    "company": "VOISS Inc.",
+    "amount_m": 0.2,
+    "city": "Lawrence",
+    "state": "KS",
+    "founded": "",
+    "cik": "0002172474",
+    "industry": "Other",
+    "category": "AI / ML",
+    "what_they_do": "Voiss AI TwinOS \u2014 AI Mentor \u8207 AI QC Master\uff0c\u4f01\u696d\u7d1a TwinOS \u57fa\u5ea7\u3002 Voiss AI TwinOS REAL TWIN 01 / 07 DOT-MATRIX WALKTHROUGH 51.",
+    "website": "https://voiss.cc"
+  },
+  {
     "date_filed": "2026-12-30",
     "company": "Didati Inc.",
     "amount_m": 0.53,
@@ -154,6 +193,36 @@
     "category": "AI / ML",
     "what_they_do": "Innovative retailers use Sparkfly to unify their customer engagement technologies to create deeper and more meaningful connections with customers.",
     "website": "https://sparkfly.com"
+  },
+  {
+    "date_filed": "2026-12-30",
+    "company": "NitinX, Inc.",
+    "amount_m": 0.1,
+    "city": "SANTA CLARA",
+    "state": "CA",
+    "founded": "",
+    "cik": "0002172612",
+    "industry": "Other Technology",
+    "category": "AI / ML",
+    "what_they_do": "Nitin.xyz is for sale on Spaceship. Secure checkout and quick transfer. See all purchase options. No hidden fees. Nitin.xyz for sale | Spaceship.com Domain for sale Nitin.xyz Free transaction support",
+    "website": "https://nitin.xyz",
+    "date_added": "2026-12-30",
+    "newly_found": true
+  },
+  {
+    "date_filed": "2026-12-30",
+    "company": "ConverSight.ai, Inc.",
+    "amount_m": 4.54,
+    "city": "Indianapolis",
+    "state": "IN",
+    "founded": "",
+    "cik": "0001777613",
+    "industry": "Other Technology",
+    "category": "AI / ML",
+    "what_they_do": "Enterprise data and agentic AI platform for manufacturers, distributors, and retailers.",
+    "website": "https://conversight.ai",
+    "date_added": "2026-12-30",
+    "newly_found": true
   },
   {
     "date_filed": "2026-12-28",
@@ -4931,19 +5000,6 @@
     "category": "Energy / Climate",
     "what_they_do": "Data centers consume enormous amounts of power; our faster, energy-efficient electro-optic modulation solution moves data across the internet.",
     "website": "https://nonlinearmaterials.com"
-  },
-  {
-    "date_filed": "2026-08-27",
-    "company": "Databricks, Inc.",
-    "amount_m": 241.2,
-    "city": "SAN FRANCISCO",
-    "state": "CA",
-    "founded": "",
-    "cik": "0001587468",
-    "industry": "Other Technology",
-    "category": "AI / ML",
-    "what_they_do": "Databricks offers a unified platform for data, analytics and AI.",
-    "website": "https://databricks.com"
   },
   {
     "date_filed": "2026-08-27",
