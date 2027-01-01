@@ -39,6 +39,21 @@
     "website": "https://voiss.cc"
   },
   {
+    "date_filed": "2026-12-31",
+    "company": "BC3 Technologies, Inc.",
+    "amount_m": 2.37,
+    "city": "BALTIMORE",
+    "state": "MD",
+    "founded": "",
+    "cik": "0002026343",
+    "industry": "Biotechnology",
+    "category": "Biotech / Health",
+    "what_they_do": "Learn about B&C Technologies!  We manufacture commercial and industrial laundry equipment, including washers, dryers, ironers, and carry a full line of parts.",
+    "website": "https://bandctech.com",
+    "date_added": "2026-12-31",
+    "newly_found": true
+  },
+  {
     "date_filed": "2026-12-30",
     "company": "Didati Inc.",
     "amount_m": 0.53,
